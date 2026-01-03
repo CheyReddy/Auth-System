@@ -1,0 +1,50 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root Theme Variables */
+:root {
+  --bg-color: #0b0d26;
+  --card-bg: #1b1f3b;
+  --text-primary: #ffffff;
+  --text-secondary: #b8b8ce;
+  --primary: #6a5acd;
+  --primary-hover: #5848c2;
+  --danger: #e83a3a;
+
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* Ensures root container always centers content */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Body should no longer handle centering */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f23;
+}
+
+/* Remove outlines automatically added on click for some browsers */
+button,
+input {
+  font-family: inherit;
+}
+
+/* Remove scrollbar for clean UI, optional */
+::-webkit-scrollbar {
+  width: 0;
+}

@@ -1,0 +1,128 @@
+/* Navbar container */
+.menu-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 64px;
+
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #ffffff;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 32px;
+  z-index: 1000;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* LEFT SECTION */
+.menu-left {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+/* Brand */
+.brand {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Nav links */
+.menu-left a {
+  text-decoration: none;
+  color: #cbd5f5;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+.menu-left a:hover {
+  color: #ffffff;
+}
+
+.menu-left a.active {
+  color: #facc15;
+  font-weight: 600;
+}
+
+/* RIGHT SECTION */
+.menu-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Logout button */
+.logout-btn {
+  background: transparent;
+  border: 1px solid #ef4444;
+  color: #ef4444;
+
+  padding: 6px 14px;
+  border-radius: 6px;
+
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+/* PROFILE */
+.profile {
+  position: relative;
+}
+
+.profile img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #475569;
+  cursor: pointer;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: absolute;
+  top: 48px;
+  right: 0;
+
+  background-color: #020617;
+  border-radius: 10px;
+  width: 160px;
+
+  display: none;
+  flex-direction: column;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+  overflow: hidden;
+}
+
+.profile:hover .dropdown {
+  display: flex;
+}
+
+.dropdown span {
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #e5e7eb;
+  cursor: pointer;
+}
+
+.dropdown span:hover {
+  background-color: #1e293b;
+}
+
+.divider {
+  height: 1px;
+  background-color: #334155;
+}

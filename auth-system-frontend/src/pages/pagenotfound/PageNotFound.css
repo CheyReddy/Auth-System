@@ -1,0 +1,73 @@
+/* Full screen container */
+.not-found-container {
+  min-height: calc(100vh - 5rem); /* adjust if navbar height changes */
+  display: flex;
+  align-items: center;
+  justify-content: center; */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Card content */
+.not-found-content {
+  background-color: #1f2426;
+  padding: 40px 30px;
+  border-radius: 12px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* 404 heading */
+.not-found-title {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #ff6b6b;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.not-found-subtitle {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+/* Message text */
+.note-found-message {
+  font-size: 0.95rem;
+  color: #adb5bd;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* Button */
+.not-found-button {
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #0d6efd;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.not-found-button:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-1px);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+  .not-found-title {
+    font-size: 4rem;
+  }
+
+  .not-found-content {
+    padding: 30px 20px;
+  }
+}
